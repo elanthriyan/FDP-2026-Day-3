@@ -1,0 +1,9 @@
+Review Notes
+
+Need security review before implementation.
+
+Questions:
+
+1. Should partner data be treated as trusted?
+2. Are trust boundaries documented?
+3. Are abuse cases identified?

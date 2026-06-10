@@ -1,0 +1,7 @@
+User
+ ↓
+Identity Provider
+ ↓
+SSO Service
+ ↓
+Application

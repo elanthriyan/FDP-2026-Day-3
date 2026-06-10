@@ -1,0 +1,7 @@
+Security Review Notes
+
+Questions:
+
+- Can a user share projects outside the company?
+- Can edit permissions be abused?
+- Can links be forwarded?
